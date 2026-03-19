@@ -1,0 +1,11 @@
+# Email sozlamalari
+EMAIL_SERVER=""
+EMAIL_LOGIN=""
+EMAIL_PASSWORD=""
+
+# Telegram sozlamalari
+TELEGRAM_TOKEN=""
+CHANNEL_ID=""
+ADMIN_ID=""
+
+
